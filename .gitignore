@@ -1,0 +1,21 @@
+# --- Derleme çıktıları (.exe ve .ico repoya dahil edildiği için yok sayılmaz) ---
+bin/
+obj/
+*.pdb
+*.user
+*.suo
+
+# --- Windows sistem dosyaları ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# --- Editör / IDE ---
+.vs/
+.vscode/
+*.swp
+
+# --- Geçici dosyalar ---
+*.tmp
+*.log
